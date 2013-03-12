@@ -42,3 +42,5 @@ d9 = g.v(d[9]).nearby(2).aggr
 // These are nodes "nearby" to both nodes in the graph
 intersect(d0, d9)
 ```
+
+See also an [intro to Jig](http://www.youtube.com/watch?v=QFaH6IvbPiw&feature=related) on YouTube
