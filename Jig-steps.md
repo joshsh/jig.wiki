@@ -1,14 +1,13 @@
-h3. Global variables
+### Global variables
 
 * g
 
-h3. Graph properties
+### Graph properties
 
 * name
 * size
 
-
-h3. Filters
+### Filters
 
 * common
 * distinct
@@ -26,7 +25,7 @@ h3. Filters
 * triples
 * trivial
 
-h3. Generator functions
+### Generator functions
 
 * aggr 1
 * bothE 1
