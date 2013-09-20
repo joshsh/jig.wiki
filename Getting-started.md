@@ -27,6 +27,9 @@ Assuming that you have named the above configuration file jig.props, start Jig w
 
     ./jig.sh jig.props
 
+You should now see the Jig REPL prompt, where you can begin typing in queries:
+
+    jig)  
 
 ### Test your connection
 
