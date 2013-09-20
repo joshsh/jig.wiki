@@ -1,4 +1,4 @@
-This page will show you how to connect a Jig client to a session on an AllegroGraph server and begin issuing queries over a repository.  Note that all of the below refers to the Java implementation of Jig (i.e. jig.sh), as opposed to the pure JavaScript implementation.
+This page will show you how to connect a Jig client to a session on an AllegroGraph server and begin issuing queries over a repository.  Note that all of the below refers to the Java implementation of Jig (i.e. jig-*.jar and jig.sh), as opposed to the pure JavaScript implementation.
 
 
 ### Start an AllegroGraph session
