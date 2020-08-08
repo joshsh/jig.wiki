@@ -1,5 +1,17 @@
 This page will show you how to connect a Jig client to a session on an AllegroGraph server and begin issuing queries over a repository.  Note that all of the below refers to the Java implementation of Jig (i.e. jig-*.jar and jig.sh), as opposed to the pure JavaScript implementation.
 
+### Build Jig
+
+As a very first step, you will need to check out the Jig code base using Git and build the project using [Maven](https://maven.apache.org/):
+
+```bash
+git clone git@github.com:joshsh/jig.git
+cd jig
+mvn install
+```
+
+This will produce the file `target/jig-[version].jar`; you can now launch Jig using `jig.sh` (see below).
+
 
 ### Start an AllegroGraph session
 
@@ -19,7 +31,6 @@ To allow Jig to connect to your newly-created session, you need the endpoint and
     com.franz.jig.username = myuser
     com.franz.jig.password = mypass
     com.franz.jig.session = http://example.org/catalogs/mycat/repositories/myrepo/session/9091/sessions/23593b0f-eab5-3b04-4d64-003048fde8f8
-
 
 ### Pass the config file to Jig
 
