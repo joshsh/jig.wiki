@@ -32,7 +32,7 @@
 * common 3
 * count
 * distinct
-* e 1
+* E 1
 * ends
 * eval
 * head
@@ -46,4 +46,4 @@
 * sum
 * tail
 * triples 4
-* v 1
+* V 1
